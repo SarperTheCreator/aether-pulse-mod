@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "aetherpulse",
+  "version": "${version}",
+  "name": "Aether Pulse",
+  "description": "Powerful aether core item mod.",
+  "authors": [
+    "YourName"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/aetherpulse/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.aetherpulse.AetherPulseMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.6",
+    "minecraft": "~1.20.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
